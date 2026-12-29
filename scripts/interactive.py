@@ -259,7 +259,7 @@ def start_label_studio_process(open_browser: bool = True) -> None:
         print(f"任务同步提示：{e}（如果尚未运行语音识别测试，请先执行批量测试）")
 
     print(f"\n标注平台访问地址：{url}")
-    print(f"登录账号：tester@example.com   密码：cockpit123")
+    print("登录信息保存在本机 label_studio/local_credentials.json，请勿分享该文件。")
     print("标注完成后导出方法：项目页面右上角 Export -> 选 JSON -> 下载后放入 label_studio/exports/ 目录，")
     print("再运行菜单【6】生成报告，报告即会自动加入 7 类人工标注统计。")
     if open_browser:
