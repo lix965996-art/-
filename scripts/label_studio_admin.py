@@ -48,7 +48,7 @@ def _load_or_init_local_creds() -> Tuple[str, str, str]:
         except Exception:
             saved = {}
     email = os.environ.get("LABEL_STUDIO_EMAIL") or saved.get("email") or "tester@example.com"
-    password = os.environ.get("LABEL_STUDIO_PASSWORD") or saved.get("password") or "cockpit123"
+    password = os.environ.get("LABEL_STUDIO_PASSWORD") or saved.get("password") or secrets.token_urlsafe(24)
     token = (
         os.environ.get("LABEL_STUDIO_API_TOKEN")
         or saved.get("api_token")
