@@ -1,0 +1,5 @@
+# Label Studio 官方稳定版（独立虚拟环境使用，避免与 Whisper/PyTorch 依赖冲突）
+# 注意：label-studio 1.23.x 声明 sentry-sdk>=2.16.0 但未封上限，
+#       若安装到 sentry-sdk 3.x 会报 Unknown option 'send_default_pii'，故显式锁定 <3.0。
+label-studio==1.23.2
+sentry-sdk>=2.16.0,<3.0

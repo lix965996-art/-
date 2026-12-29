@@ -1,0 +1,21 @@
+# 主环境依赖清单（在 .venv 中安装，Python 3.12）
+# 重要说明：PyTorch 新版在 PyPI 的 Windows 默认 wheel 是 CPU 版，
+# 因此显式指定官方 cu128 源与 +cu128 版本以支持 RTX 50 系显卡（Blackwell sm_120）。
+# 若在没有 NVIDIA GPU 的电脑重装，把 torch==2.9.1+cu128 换成 torch 并去掉下面的 --extra-index-url。
+--index-url https://pypi.org/simple
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+torch==2.9.1+cu128
+openai-whisper==20250625
+jiwer==4.0.0
+jieba==0.42.1
+numba==0.68.1
+numpy==2.5.5
+pandas==3.1.2
+openpyxl==3.1.5
+matplotlib==3.11.2
+soundfile==0.14.0
+sounddevice==0.5.6
+pytest==9.2.0
+requests==2.34.2
+zhconv==1.4.3

@@ -1,0 +1,5 @@
+﻿exp_id,label,samples,exact_match_cnt,exact_match_rate,biz_match_cnt,biz_match_rate,trad_simp_only_cnt,real_diff_cnt,cer_micro,cer_digit_norm_micro,cer_biz_norm_micro,mean_latency_sec,p50_latency_sec,p95_latency_sec
+baseline,"基线 (beam=5, 无prompt)",120,38,0.3167,74,0.6167,31,46,0.2101,0.1922,0.0641,0.8468,0.7825,1.4375
+greedy_b1,贪心解码 (beam=1),120,30,0.25,70,0.5833,35,50,0.2487,0.231,0.0809,0.2794,0.276,0.3885
+prompt_simp,简体引导 Prompt (beam=5),120,67,0.5583,72,0.6,0,48,0.0874,0.0675,0.0675,0.4342,0.4229,0.6191
+prompt_hotword,简体+热词 Prompt (beam=5),120,75,0.625,80,0.6667,0,40,0.0782,0.0573,0.0573,0.4313,0.4203,0.5952

@@ -1,0 +1,1802 @@
+[
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-001.wav",
+      "case_id": "TC-AC-001",
+      "condition": "clean",
+      "reference_text": "打开空调，将温度设置为26度",
+      "asr_text": "打开空调,将温度设置为26度。",
+      "meta_info": "用例编号：TC-AC-001 ｜ 模块：空调控制 ｜ 场景：温度设定-阿拉伯数字混读 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-001",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-002.wav",
+      "case_id": "TC-AC-002",
+      "condition": "clean",
+      "reference_text": "把主驾空调调到24度",
+      "asr_text": "把主架空调调到24度",
+      "meta_info": "用例编号：TC-AC-002 ｜ 模块：空调控制 ｜ 场景：温度设定-中文数字读法 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-002",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-003.wav",
+      "case_id": "TC-AC-003",
+      "condition": "clean",
+      "reference_text": "空调温度再调高两度",
+      "asr_text": "空调温度再调高2度",
+      "meta_info": "用例编号：TC-AC-003 ｜ 模块：空调控制 ｜ 场景：相对调节-温度升高 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-003",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-004.wav",
+      "case_id": "TC-AC-004",
+      "condition": "clean",
+      "reference_text": "有点冷把空调调低一点",
+      "asr_text": "有点冷,把空调调低一点。",
+      "meta_info": "用例编号：TC-AC-004 ｜ 模块：空调控制 ｜ 场景：相对调节-口语怕冷 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-004",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-005.wav",
+      "case_id": "TC-AC-005",
+      "condition": "clean",
+      "reference_text": "把风量调到三档",
+      "asr_text": "把風量調到三檔",
+      "meta_info": "用例编号：TC-AC-005 ｜ 模块：空调控制 ｜ 场景：风量档位-具体数字 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-005",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-006.wav",
+      "case_id": "TC-AC-006",
+      "condition": "clean",
+      "reference_text": "风太大了小一点风",
+      "asr_text": "風太大了,小一點風",
+      "meta_info": "用例编号：TC-AC-006 ｜ 模块：空调控制 ｜ 场景：风量调节-模糊档位 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-006",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-007.wav",
+      "case_id": "TC-AC-007",
+      "condition": "clean",
+      "reference_text": "空调改成吹脚和吹玻璃模式",
+      "asr_text": "空调改成吹脚和吹玻璃模式",
+      "meta_info": "用例编号：TC-AC-007 ｜ 模块：空调控制 ｜ 场景：出风模式-专业术语 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-007",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-008.wav",
+      "case_id": "TC-AC-008",
+      "condition": "clean",
+      "reference_text": "外面尾气太重了切成内循环",
+      "asr_text": "外面尾气太重了,切成内循环。",
+      "meta_info": "用例编号：TC-AC-008 ｜ 模块：空调控制 ｜ 场景：内外循环-意图驱动 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-008",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-009.wav",
+      "case_id": "TC-AC-009",
+      "condition": "clean",
+      "reference_text": "前挡风玻璃起雾了开除雾",
+      "asr_text": "前挡风玻璃起雾了,开除雾。",
+      "meta_info": "用例编号：TC-AC-009 ｜ 模块：空调控制 ｜ 场景：除雾功能-紧急安全 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-009",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-010.wav",
+      "case_id": "TC-AC-010",
+      "condition": "clean",
+      "reference_text": "副驾太热了把副驾温度降到22度",
+      "asr_text": "副架太热了,把副架温度降到22度",
+      "meta_info": "用例编号：TC-AC-010 ｜ 模块：空调控制 ｜ 场景：分区控制-副驾专属 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-010",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-011.wav",
+      "case_id": "TC-AC-011",
+      "condition": "clean",
+      "reference_text": "把后排空调关掉前排保持",
+      "asr_text": "把後排空調關掉,前排保持",
+      "meta_info": "用例编号：TC-AC-011 ｜ 模块：空调控制 ｜ 场景：多区域组合开关 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-011",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-012.wav",
+      "case_id": "TC-AC-012",
+      "condition": "clean",
+      "reference_text": "把空调温度调到最低",
+      "asr_text": "把空调温度调到最低",
+      "meta_info": "用例编号：TC-AC-012 ｜ 模块：空调控制 ｜ 场景：温度边界值-最低 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-012",
+      "condition": "clean",
+      "module": "空调控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-001.wav",
+      "case_id": "TC-WIN-001",
+      "condition": "clean",
+      "reference_text": "把主驾驶车窗全部打开",
+      "asr_text": "把主驾驶车窗全部打开",
+      "meta_info": "用例编号：TC-WIN-001 ｜ 模块：车窗控制 ｜ 场景：主驾车窗全开 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-001",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-002.wav",
+      "case_id": "TC-WIN-002",
+      "condition": "clean",
+      "reference_text": "右后车窗打开三分之一",
+      "asr_text": "右后车窗打开三分之一",
+      "meta_info": "用例编号：TC-WIN-002 ｜ 模块：车窗控制 ｜ 场景：车窗比例-三分之一 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-002",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-003.wav",
+      "case_id": "TC-WIN-003",
+      "condition": "clean",
+      "reference_text": "主驾车窗开条缝透透气",
+      "asr_text": "主駕車窗開條縫透透氣",
+      "meta_info": "用例编号：TC-WIN-003 ｜ 模块：车窗控制 ｜ 场景：模糊开口-开条缝 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-003",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-004.wav",
+      "case_id": "TC-WIN-004",
+      "condition": "clean",
+      "reference_text": "把车窗摇下来一半",
+      "asr_text": "把車窗搖下來一半",
+      "meta_info": "用例编号：TC-WIN-004 ｜ 模块：车窗控制 ｜ 场景：同音字干扰-窗/床 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-004",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-005.wav",
+      "case_id": "TC-WIN-005",
+      "condition": "clean",
+      "reference_text": "把车窗升起来",
+      "asr_text": "把車窗升起來",
+      "meta_info": "用例编号：TC-WIN-005 ｜ 模块：车窗控制 ｜ 场景：近音字干扰-升/剩 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-005",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-006.wav",
+      "case_id": "TC-WIN-006",
+      "condition": "clean",
+      "reference_text": "车窗开四指宽",
+      "asr_text": "車窗開四指寬",
+      "meta_info": "用例编号：TC-WIN-006 ｜ 模块：车窗控制 ｜ 场景：平翘舌干扰-四/十 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-006",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-007.wav",
+      "case_id": "TC-WIN-007",
+      "condition": "clean",
+      "reference_text": "打开前排两个车窗关闭后排车窗",
+      "asr_text": "打开前排两个车窗,关闭后排车窗",
+      "meta_info": "用例编号：TC-WIN-007 ｜ 模块：车窗控制 ｜ 场景：前后排组合车窗 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-007",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-008.wav",
+      "case_id": "TC-WIN-008",
+      "condition": "clean",
+      "reference_text": "把天窗遮阳帘打开一半",
+      "asr_text": "把天窗遮阳连打开一半",
+      "meta_info": "用例编号：TC-WIN-008 ｜ 模块：车窗控制 ｜ 场景：天窗遮阳帘控制 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-008",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-009.wav",
+      "case_id": "TC-WIN-009",
+      "condition": "clean",
+      "reference_text": "把后排儿童车窗锁打开",
+      "asr_text": "把後排兒童車窗所打開",
+      "meta_info": "用例编号：TC-WIN-009 ｜ 模块：车窗控制 ｜ 场景：儿童车窗锁 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-009",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-010.wav",
+      "case_id": "TC-WIN-010",
+      "condition": "clean",
+      "reference_text": "左后车窗下降百分之四十",
+      "asr_text": "左后车窗下降40%",
+      "meta_info": "用例编号：TC-WIN-010 ｜ 模块：车窗控制 ｜ 场景：百分比精确控制 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-010",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-011.wav",
+      "case_id": "TC-WIN-011",
+      "condition": "clean",
+      "reference_text": "帮我把右边两个车窗都降下来一半左边的先不要动",
+      "asr_text": "帮我把右边两个车窗都降下来一半,左边的先不要动。",
+      "meta_info": "用例编号：TC-WIN-011 ｜ 模块：车窗控制 ｜ 场景：非对称车窗长指令 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-011",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-WIN-012.wav",
+      "case_id": "TC-WIN-012",
+      "condition": "clean",
+      "reference_text": "关窗",
+      "asr_text": "關窗",
+      "meta_info": "用例编号：TC-WIN-012 ｜ 模块：车窗控制 ｜ 场景：极短车窗指令 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-WIN-012",
+      "condition": "clean",
+      "module": "车窗控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-001.wav",
+      "case_id": "TC-DOR-001",
+      "condition": "clean",
+      "reference_text": "解锁全车车门",
+      "asr_text": "解鎖全車車門",
+      "meta_info": "用例编号：TC-DOR-001 ｜ 模块：车门控制 ｜ 场景：全车解锁 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-001",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-002.wav",
+      "case_id": "TC-DOR-002",
+      "condition": "clean",
+      "reference_text": "打开后排左右两侧的儿童安全锁",
+      "asr_text": "打开后排左右两侧的儿童安全锁",
+      "meta_info": "用例编号：TC-DOR-002 ｜ 模块：车门控制 ｜ 场景：后排儿童锁双侧 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-002",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-003.wav",
+      "case_id": "TC-DOR-003",
+      "condition": "clean",
+      "reference_text": "把后备箱尾门打开",
+      "asr_text": "把後備廂尾門打開",
+      "meta_info": "用例编号：TC-DOR-003 ｜ 模块：车门控制 ｜ 场景：后备箱开启 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-003",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-004.wav",
+      "case_id": "TC-DOR-004",
+      "condition": "clean",
+      "reference_text": "后备箱关一下我手里有东西",
+      "asr_text": "後背相關一下,我手裡有東西。",
+      "meta_info": "用例编号：TC-DOR-004 ｜ 模块：车门控制 ｜ 场景：后备箱关闭-情景口语 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-004",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-005.wav",
+      "case_id": "TC-DOR-005",
+      "condition": "clean",
+      "reference_text": "电动尾门高度调到百分之六十",
+      "asr_text": "电动尾门高度掉到60%",
+      "meta_info": "用例编号：TC-DOR-005 ｜ 模块：车门控制 ｜ 场景：电尾门高度百分比 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-005",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-006.wav",
+      "case_id": "TC-DOR-006",
+      "condition": "clean",
+      "reference_text": "打开充电口盖我要充电",
+      "asr_text": "打开充电口盖,我要充电。",
+      "meta_info": "用例编号：TC-DOR-006 ｜ 模块：车门控制 ｜ 场景：充电口盖开启 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-006",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-007.wav",
+      "case_id": "TC-DOR-007",
+      "condition": "clean",
+      "reference_text": "右后车门没关严帮我重新锁一下",
+      "asr_text": "右后车门没关研,帮我重新锁一下。",
+      "meta_info": "用例编号：TC-DOR-007 ｜ 模块：车门控制 ｜ 场景：车门锁止补充确认 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-007",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-008.wav",
+      "case_id": "TC-DOR-008",
+      "condition": "clean",
+      "reference_text": "现在车速60公里把车门解锁",
+      "asr_text": "現在車速60公里,把車門解鎖",
+      "meta_info": "用例编号：TC-DOR-008 ｜ 模块：车门控制 ｜ 场景：行驶中车门解锁-安全敏感 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-008",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-009.wav",
+      "case_id": "TC-DOR-009",
+      "condition": "clean",
+      "reference_text": "打开右侧电动滑门",
+      "asr_text": "打开右侧电动滑门",
+      "meta_info": "用例编号：TC-DOR-009 ｜ 模块：车门控制 ｜ 场景：电动侧滑门 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-009",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-010.wav",
+      "case_id": "TC-DOR-010",
+      "condition": "clean",
+      "reference_text": "用手机蓝牙钥匙把车门锁上",
+      "asr_text": "用手机拦牙钥匙把车门锁上",
+      "meta_info": "用例编号：TC-DOR-010 ｜ 模块：车门控制 ｜ 场景：蓝牙钥匙锁车 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-010",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-011.wav",
+      "case_id": "TC-DOR-011",
+      "condition": "clean",
+      "reference_text": "只开左后车门其他车门保持锁止",
+      "asr_text": "只開左後車門,其他車門保持鎖匙",
+      "meta_info": "用例编号：TC-DOR-011 ｜ 模块：车门控制 ｜ 场景：单门独立控制 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-011",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-DOR-012.wav",
+      "case_id": "TC-DOR-012",
+      "condition": "clean",
+      "reference_text": "开一下后面的盖子我要放行李",
+      "asr_text": "開一下後面的蓋子,我要放行李。",
+      "meta_info": "用例编号：TC-DOR-012 ｜ 模块：车门控制 ｜ 场景：模糊指代-后面的盖子 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-DOR-012",
+      "condition": "clean",
+      "module": "车门控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-001.wav",
+      "case_id": "TC-NAV-001",
+      "condition": "clean",
+      "reference_text": "导航去广州南站",
+      "asr_text": "到航去廣州南站",
+      "meta_info": "用例编号：TC-NAV-001 ｜ 模块：导航控制 ｜ 场景：目的地导航-交通枢纽 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-001",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-002.wav",
+      "case_id": "TC-NAV-002",
+      "condition": "clean",
+      "reference_text": "先导航到佛山创意产业园再去岭南天地",
+      "asr_text": "先导航到佛山創意禅業園,再去領南天地。",
+      "meta_info": "用例编号：TC-NAV-002 ｜ 模块：导航控制 ｜ 场景：多途经点规划 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-002",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-003.wav",
+      "case_id": "TC-NAV-003",
+      "condition": "clean",
+      "reference_text": "附近有没有空闲的快充站",
+      "asr_text": "附近有沒有空閒的快充站",
+      "meta_info": "用例编号：TC-NAV-003 ｜ 模块：导航控制 ｜ 场景：充电站模糊搜索 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-003",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-004.wav",
+      "case_id": "TC-NAV-004",
+      "condition": "clean",
+      "reference_text": "避开高速走国道去肇庆",
+      "asr_text": "避開高速,走國道去照慶。",
+      "meta_info": "用例编号：TC-NAV-004 ｜ 模块：导航控制 ｜ 场景：路线偏好-避开高速 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-004",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-005.wav",
+      "case_id": "TC-NAV-005",
+      "condition": "clean",
+      "reference_text": "沿途找一个麦当劳顺便加个油",
+      "asr_text": "沿途找一个麦当劳,顺便加个油。",
+      "meta_info": "用例编号：TC-NAV-005 ｜ 模块：导航控制 ｜ 场景：沿途搜索复合场景 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-005",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-006.wav",
+      "case_id": "TC-NAV-006",
+      "condition": "clean",
+      "reference_text": "导航回家",
+      "asr_text": "到航回家",
+      "meta_info": "用例编号：TC-NAV-006 ｜ 模块：导航控制 ｜ 场景：快捷地址-回家 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-006",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-007.wav",
+      "case_id": "TC-NAV-007",
+      "condition": "clean",
+      "reference_text": "退出当前导航重新规划路线",
+      "asr_text": "退出當前導航,重新規劃路線",
+      "meta_info": "用例编号：TC-NAV-007 ｜ 模块：导航控制 ｜ 场景：取消当前导航 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-007",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-008.wav",
+      "case_id": "TC-NAV-008",
+      "condition": "clean",
+      "reference_text": "去禅城区季华五路28号",
+      "asr_text": "去禅城區計劃五路28號",
+      "meta_info": "用例编号：TC-NAV-008 ｜ 模块：导航控制 ｜ 场景：数字门牌号地址 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-008",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-009.wav",
+      "case_id": "TC-NAV-009",
+      "condition": "clean",
+      "reference_text": "导航到河北蔚县",
+      "asr_text": "岛航岛河北预线",
+      "meta_info": "用例编号：TC-NAV-009 ｜ 模块：导航控制 ｜ 场景：多音字生僻地名-蔚县 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-009",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-010.wav",
+      "case_id": "TC-NAV-010",
+      "condition": "clean",
+      "reference_text": "导航去重庆涪陵",
+      "asr_text": "到航去重慶福陵",
+      "meta_info": "用例编号：TC-NAV-010 ｜ 模块：导航控制 ｜ 场景：多音字生僻地名-涪陵 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-010",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-011.wav",
+      "case_id": "TC-NAV-011",
+      "condition": "clean",
+      "reference_text": "导航去白云机场T2航站楼",
+      "asr_text": "導航去白雲機場替二航站樓",
+      "meta_info": "用例编号：TC-NAV-011 ｜ 模块：导航控制 ｜ 场景：航站楼字母数字混合 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-011",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-NAV-012.wav",
+      "case_id": "TC-NAV-012",
+      "condition": "clean",
+      "reference_text": "前面五公里路况怎么样堵不堵",
+      "asr_text": "前面5公里路况怎么样,堵不堵?",
+      "meta_info": "用例编号：TC-NAV-012 ｜ 模块：导航控制 ｜ 场景：实时路况询问 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-NAV-012",
+      "condition": "clean",
+      "module": "导航控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-001.wav",
+      "case_id": "TC-MUS-001",
+      "condition": "clean",
+      "reference_text": "播放周杰伦的晴天",
+      "asr_text": "播放周杰倫的晴天",
+      "meta_info": "用例编号：TC-MUS-001 ｜ 模块：音乐播放 ｜ 场景：指定歌手与歌曲 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-001",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-002.wav",
+      "case_id": "TC-MUS-002",
+      "condition": "clean",
+      "reference_text": "播放林俊杰的专辑江南",
+      "asr_text": "播放林俊杰的專輯江南",
+      "meta_info": "用例编号：TC-MUS-002 ｜ 模块：音乐播放 ｜ 场景：歌手加专辑名 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-002",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-003.wav",
+      "case_id": "TC-MUS-003",
+      "condition": "clean",
+      "reference_text": "放点轻音乐我想休息一下",
+      "asr_text": "放点轻音乐,我想休息一下。",
+      "meta_info": "用例编号：TC-MUS-003 ｜ 模块：音乐播放 ｜ 场景：场景化音乐点播 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-003",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-004.wav",
+      "case_id": "TC-MUS-004",
+      "condition": "clean",
+      "reference_text": "音乐先暂停一下",
+      "asr_text": "音乐先暂停一下",
+      "meta_info": "用例编号：TC-MUS-004 ｜ 模块：音乐播放 ｜ 场景：音乐暂停控制 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-004",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-005.wav",
+      "case_id": "TC-MUS-005",
+      "condition": "clean",
+      "reference_text": "继续刚才那首歌",
+      "asr_text": "繼續剛才那首歌",
+      "meta_info": "用例编号：TC-MUS-005 ｜ 模块：音乐播放 ｜ 场景：继续播放指令 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-005",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-006.wav",
+      "case_id": "TC-MUS-006",
+      "condition": "clean",
+      "reference_text": "切下一首歌",
+      "asr_text": "切下一首歌",
+      "meta_info": "用例编号：TC-MUS-006 ｜ 模块：音乐播放 ｜ 场景：切歌指令 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-006",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-007.wav",
+      "case_id": "TC-MUS-007",
+      "condition": "clean",
+      "reference_text": "音量调到15",
+      "asr_text": "音量調到15",
+      "meta_info": "用例编号：TC-MUS-007 ｜ 模块：音乐播放 ｜ 场景：音量档位数字 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-007",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-008.wav",
+      "case_id": "TC-MUS-008",
+      "condition": "clean",
+      "reference_text": "声音太大了调小两格",
+      "asr_text": "声音太大了,调小两格。",
+      "meta_info": "用例编号：TC-MUS-008 ｜ 模块：音乐播放 ｜ 场景：音量相对格数 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-008",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-009.wav",
+      "case_id": "TC-MUS-009",
+      "condition": "clean",
+      "reference_text": "这首歌不错帮我收藏起来",
+      "asr_text": "這首歌不錯,幫我收藏起來",
+      "meta_info": "用例编号：TC-MUS-009 ｜ 模块：音乐播放 ｜ 场景：收藏当前歌曲 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-009",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-010.wav",
+      "case_id": "TC-MUS-010",
+      "condition": "clean",
+      "reference_text": "从1分30秒开始播",
+      "asr_text": "从1分30秒开始播",
+      "meta_info": "用例编号：TC-MUS-010 ｜ 模块：音乐播放 ｜ 场景：指定播放时间点 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-010",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-011.wav",
+      "case_id": "TC-MUS-011",
+      "condition": "clean",
+      "reference_text": "切换成蓝牙音乐播放",
+      "asr_text": "切換成藍牙音樂播放",
+      "meta_info": "用例编号：TC-MUS-011 ｜ 模块：音乐播放 ｜ 场景：音源切换 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-011",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUS-012.wav",
+      "case_id": "TC-MUS-012",
+      "condition": "clean",
+      "reference_text": "播放一首Taylor Swift的Love Story",
+      "asr_text": "播放一首 Taylor Swift 的 Love Story",
+      "meta_info": "用例编号：TC-MUS-012 ｜ 模块：音乐播放 ｜ 场景：中英混合歌名 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUS-012",
+      "condition": "clean",
+      "module": "音乐播放"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-001.wav",
+      "case_id": "TC-TEL-001",
+      "condition": "clean",
+      "reference_text": "打电话给张三",
+      "asr_text": "打電話給張三",
+      "meta_info": "用例编号：TC-TEL-001 ｜ 模块：电话控制 ｜ 场景：按联系人姓名拨打 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-001",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-002.wav",
+      "case_id": "TC-TEL-002",
+      "condition": "clean",
+      "reference_text": "拨打10086",
+      "asr_text": "波打1086",
+      "meta_info": "用例编号：TC-TEL-002 ｜ 模块：电话控制 ｜ 场景：短号码拨打 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-002",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-003.wav",
+      "case_id": "TC-TEL-003",
+      "condition": "clean",
+      "reference_text": "拨打13800138000",
+      "asr_text": "撥打138-0013-800",
+      "meta_info": "用例编号：TC-TEL-003 ｜ 模块：电话控制 ｜ 场景：完整手机号拨打 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-003",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-004.wav",
+      "case_id": "TC-TEL-004",
+      "condition": "clean",
+      "reference_text": "拨打13895201234",
+      "asr_text": "波打13895-201234",
+      "meta_info": "用例编号：TC-TEL-004 ｜ 模块：电话控制 ｜ 场景：号码中“幺”读法 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-004",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-005.wav",
+      "case_id": "TC-TEL-005",
+      "condition": "clean",
+      "reference_text": "重拨刚才那个未接电话",
+      "asr_text": "重播刚才那个未接电话",
+      "meta_info": "用例编号：TC-TEL-005 ｜ 模块：电话控制 ｜ 场景：重拨未接电话 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-005",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-006.wav",
+      "case_id": "TC-TEL-006",
+      "condition": "clean",
+      "reference_text": "接听电话打开免提",
+      "asr_text": "接聽電話,打開免題",
+      "meta_info": "用例编号：TC-TEL-006 ｜ 模块：电话控制 ｜ 场景：接听并开免提 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-006",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-007.wav",
+      "case_id": "TC-TEL-007",
+      "condition": "clean",
+      "reference_text": "挂断这个陌生来电",
+      "asr_text": "挂断这个陌生来点",
+      "meta_info": "用例编号：TC-TEL-007 ｜ 模块：电话控制 ｜ 场景：挂断陌生来电 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-007",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-008.wav",
+      "case_id": "TC-TEL-008",
+      "condition": "clean",
+      "reference_text": "通话保持静音先别让对方听到",
+      "asr_text": "通話保持靜音,先別讓對方聽到。",
+      "meta_info": "用例编号：TC-TEL-008 ｜ 模块：电话控制 ｜ 场景：通话中静音 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-008",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-009.wav",
+      "case_id": "TC-TEL-009",
+      "condition": "clean",
+      "reference_text": "打给李经理的手机号别打座机",
+      "asr_text": "打给李经理的手机号,别打坐机。",
+      "meta_info": "用例编号：TC-TEL-009 ｜ 模块：电话控制 ｜ 场景：联系人多号码区分 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-009",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-010.wav",
+      "case_id": "TC-TEL-010",
+      "condition": "clean",
+      "reference_text": "打给刘洋",
+      "asr_text": "打给刘洋",
+      "meta_info": "用例编号：TC-TEL-010 ｜ 模块：电话控制 ｜ 场景：同音姓名区分 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-010",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-011.wav",
+      "case_id": "TC-TEL-011",
+      "condition": "clean",
+      "reference_text": "拨打120急救电话",
+      "asr_text": "撥打120急救电话",
+      "meta_info": "用例编号：TC-TEL-011 ｜ 模块：电话控制 ｜ 场景：紧急救援电话 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-011",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-TEL-012.wav",
+      "case_id": "TC-TEL-012",
+      "condition": "clean",
+      "reference_text": "帮我回一下下午三点给我打过电话的王总用蓝牙电话拨过去",
+      "asr_text": "帮我回一下下午三点给我打过电话的王总,用蓝牙电话播过去。",
+      "meta_info": "用例编号：TC-TEL-012 ｜ 模块：电话控制 ｜ 场景：复杂长句电话指令 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-TEL-012",
+      "condition": "clean",
+      "module": "电话控制"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-001.wav",
+      "case_id": "TC-STS-001",
+      "condition": "clean",
+      "reference_text": "现在还能跑多少公里",
+      "asr_text": "现在还能讨多少公里?",
+      "meta_info": "用例编号：TC-STS-001 ｜ 模块：车辆状态查询 ｜ 场景：续航里程查询 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-001",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-002.wav",
+      "case_id": "TC-STS-002",
+      "condition": "clean",
+      "reference_text": "电池还剩百分之多少电",
+      "asr_text": "电池还剩百分之多少电",
+      "meta_info": "用例编号：TC-STS-002 ｜ 模块：车辆状态查询 ｜ 场景：电池SOC百分比 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-002",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-003.wav",
+      "case_id": "TC-STS-003",
+      "condition": "clean",
+      "reference_text": "左后轮胎压正常吗",
+      "asr_text": "左後輪胎壓正常嗎?",
+      "meta_info": "用例编号：TC-STS-003 ｜ 模块：车辆状态查询 ｜ 场景：单轮胎压询问 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-003",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-004.wav",
+      "case_id": "TC-STS-004",
+      "condition": "clean",
+      "reference_text": "我现在开多快",
+      "asr_text": "我現在開多快",
+      "meta_info": "用例编号：TC-STS-004 ｜ 模块：车辆状态查询 ｜ 场景：当前车速口语查询 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-004",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-005.wav",
+      "case_id": "TC-STS-005",
+      "condition": "clean",
+      "reference_text": "最近一百公里的平均油耗是多少",
+      "asr_text": "最近100公里的平均油耗是多少?",
+      "meta_info": "用例编号：TC-STS-005 ｜ 模块：车辆状态查询 ｜ 场景：百公里平均油耗 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-005",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-006.wav",
+      "case_id": "TC-STS-006",
+      "condition": "clean",
+      "reference_text": "距离下次保养还有多远",
+      "asr_text": "距离下次保养还有多远",
+      "meta_info": "用例编号：TC-STS-006 ｜ 模块：车辆状态查询 ｜ 场景：保养剩余里程 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-006",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-007.wav",
+      "case_id": "TC-STS-007",
+      "condition": "clean",
+      "reference_text": "四个车门都关好了吗",
+      "asr_text": "四个车门都关好了吗?",
+      "meta_info": "用例编号：TC-STS-007 ｜ 模块：车辆状态查询 ｜ 场景：四门关闭状态检查 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-007",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-008.wav",
+      "case_id": "TC-STS-008",
+      "condition": "clean",
+      "reference_text": "仪表盘上黄色的发动机灯亮了是什么意思",
+      "asr_text": "以表盘上黄色的发动机灯亮了是什么意思?",
+      "meta_info": "用例编号：TC-STS-008 ｜ 模块：车辆状态查询 ｜ 场景：故障灯含义询问 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-008",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-009.wav",
+      "case_id": "TC-STS-009",
+      "condition": "clean",
+      "reference_text": "现在充电功率是多少千瓦",
+      "asr_text": "现在充电功率是多少千瓦?",
+      "meta_info": "用例编号：TC-STS-009 ｜ 模块：车辆状态查询 ｜ 场景：充电功率数值单位 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-009",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-010.wav",
+      "case_id": "TC-STS-010",
+      "condition": "clean",
+      "reference_text": "车内现在多少度",
+      "asr_text": "車內現在多少度",
+      "meta_info": "用例编号：TC-STS-010 ｜ 模块：车辆状态查询 ｜ 场景：车内温度查询 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-010",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-011.wav",
+      "case_id": "TC-STS-011",
+      "condition": "clean",
+      "reference_text": "胎压是2.3还是2.5",
+      "asr_text": "胎压是2.3还是2.5",
+      "meta_info": "用例编号：TC-STS-011 ｜ 模块：车辆状态查询 ｜ 场景：小数点读法对比 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-011",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-STS-012.wav",
+      "case_id": "TC-STS-012",
+      "condition": "clean",
+      "reference_text": "帮我看看还剩多少油续航多少公里还能不能撑到服务区",
+      "asr_text": "幫我看看還剩多少油,續航多少公里,還能不能撐到服務區。",
+      "meta_info": "用例编号：TC-STS-012 ｜ 模块：车辆状态查询 ｜ 场景：多状态连续追问 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-STS-012",
+      "condition": "clean",
+      "module": "车辆状态查询"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-001.wav",
+      "case_id": "TC-AMB-001",
+      "condition": "clean",
+      "reference_text": "太热了",
+      "asr_text": "太热了",
+      "meta_info": "用例编号：TC-AMB-001 ｜ 模块：模糊语义识别 ｜ 场景：体感表达-热 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-001",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-002.wav",
+      "case_id": "TC-AMB-002",
+      "condition": "clean",
+      "reference_text": "车里有点闷",
+      "asr_text": "车里有点问",
+      "meta_info": "用例编号：TC-AMB-002 ｜ 模块：模糊语义识别 ｜ 场景：体感表达-闷 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-002",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-003.wav",
+      "case_id": "TC-AMB-003",
+      "condition": "clean",
+      "reference_text": "调高一点",
+      "asr_text": "调高一点",
+      "meta_info": "用例编号：TC-AMB-003 ｜ 模块：模糊语义识别 ｜ 场景：缺少宾语省略句 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-003",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-004.wav",
+      "case_id": "TC-AMB-004",
+      "condition": "clean",
+      "reference_text": "车里味儿大",
+      "asr_text": "車禮味而大",
+      "meta_info": "用例编号：TC-AMB-004 ｜ 模块：模糊语义识别 ｜ 场景：气味模糊描述 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-004",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-005.wav",
+      "case_id": "TC-AMB-005",
+      "condition": "clean",
+      "reference_text": "嗯那个帮我导一下航到万达广场",
+      "asr_text": "那个帮我导一下航道万达广场",
+      "meta_info": "用例编号：TC-AMB-005 ｜ 模块：模糊语义识别 ｜ 场景：犹豫停顿与口头禅 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-005",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-006.wav",
+      "case_id": "TC-AMB-006",
+      "condition": "clean",
+      "reference_text": "把温度调到二十五不对调到二十三度",
+      "asr_text": "把温度调到25,不对,调到23度",
+      "meta_info": "用例编号：TC-AMB-006 ｜ 模块：模糊语义识别 ｜ 场景：自我修正-数字改口 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-006",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-007.wav",
+      "case_id": "TC-AMB-007",
+      "condition": "clean",
+      "reference_text": "去佛山站算了不去那去广州东站",
+      "asr_text": "去佛山站,算了不去那,去廣州東站。",
+      "meta_info": "用例编号：TC-AMB-007 ｜ 模块：模糊语义识别 ｜ 场景：自我修正-目的地改口 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-007",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-008.wav",
+      "case_id": "TC-AMB-008",
+      "condition": "clean",
+      "reference_text": "窗户嗯左边那个",
+      "asr_text": "窗戶、文、左邊那個",
+      "meta_info": "用例编号：TC-AMB-008 ｜ 模块：模糊语义识别 ｜ 场景：断续口语-位置省略 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-008",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-009.wav",
+      "case_id": "TC-AMB-009",
+      "condition": "clean",
+      "reference_text": "把车窗降二",
+      "asr_text": "把車窗降二",
+      "meta_info": "用例编号：TC-AMB-009 ｜ 模块：模糊语义识别 ｜ 场景：谐音歧义-降二 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-009",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-010.wav",
+      "case_id": "TC-AMB-010",
+      "condition": "clean",
+      "reference_text": "难道不能把空调关小一点吗",
+      "asr_text": "難道不能把空調觀小一點嗎?",
+      "meta_info": "用例编号：TC-AMB-010 ｜ 模块：模糊语义识别 ｜ 场景：反问句型控制 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-010",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-011.wav",
+      "case_id": "TC-AMB-011",
+      "condition": "clean",
+      "reference_text": "把窗子打开哈有点热得很",
+      "asr_text": "把窗子打开哈,有点热得很。",
+      "meta_info": "用例编号：TC-AMB-011 ｜ 模块：模糊语义识别 ｜ 场景：方言口音词汇-川渝腔 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-011",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AMB-012.wav",
+      "case_id": "TC-AMB-012",
+      "condition": "clean",
+      "reference_text": "声音小点",
+      "asr_text": "声音小点",
+      "meta_info": "用例编号：TC-AMB-012 ｜ 模块：模糊语义识别 ｜ 场景：跨模块模糊音量 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AMB-012",
+      "condition": "clean",
+      "module": "模糊语义识别"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-001.wav",
+      "case_id": "TC-MUL-001",
+      "condition": "clean",
+      "reference_text": "再调低两度",
+      "asr_text": "再调低两度",
+      "meta_info": "用例编号：TC-MUL-001 ｜ 模块：多轮对话 ｜ 场景：温度连续微调 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-001",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-002.wav",
+      "case_id": "TC-MUL-002",
+      "condition": "clean",
+      "reference_text": "改成走高速的路线",
+      "asr_text": "改成走高速的路線",
+      "meta_info": "用例编号：TC-MUL-002 ｜ 模块：多轮对话 ｜ 场景：路线偏好追加 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-002",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-003.wav",
+      "case_id": "TC-MUL-003",
+      "condition": "clean",
+      "reference_text": "换成他的其他专辑",
+      "asr_text": "换成他的其他专辑",
+      "meta_info": "用例编号：TC-MUL-003 ｜ 模块：多轮对话 ｜ 场景：代词指代歌手 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-003",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-004.wav",
+      "case_id": "TC-MUL-004",
+      "condition": "clean",
+      "reference_text": "右边那个再开大点",
+      "asr_text": "又敢那个再开大点",
+      "meta_info": "用例编号：TC-MUL-004 ｜ 模块：多轮对话 ｜ 场景：车窗方位指代 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-004",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-005.wav",
+      "case_id": "TC-MUL-005",
+      "condition": "clean",
+      "reference_text": "打那个北京的号码",
+      "asr_text": "打那個北京的號碼",
+      "meta_info": "用例编号：TC-MUL-005 ｜ 模块：多轮对话 ｜ 场景：号码选择补充 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-005",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-006.wav",
+      "case_id": "TC-MUL-006",
+      "condition": "clean",
+      "reference_text": "风也别太大",
+      "asr_text": "风也别太大",
+      "meta_info": "用例编号：TC-MUL-006 ｜ 模块：多轮对话 ｜ 场景：省略动词省略主语 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-006",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-007.wav",
+      "case_id": "TC-MUL-007",
+      "condition": "clean",
+      "reference_text": "胎压低的话怎么办",
+      "asr_text": "胎压低的话怎么办",
+      "meta_info": "用例编号：TC-MUL-007 ｜ 模块：多轮对话 ｜ 场景：查询后续追问 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-007",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-008.wav",
+      "case_id": "TC-MUL-008",
+      "condition": "clean",
+      "reference_text": "算了先找个厕所",
+      "asr_text": "算了,先找个厕所",
+      "meta_info": "用例编号：TC-MUL-008 ｜ 模块：多轮对话 ｜ 场景：意图突然打断变更 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-008",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-009.wav",
+      "case_id": "TC-MUL-009",
+      "condition": "clean",
+      "reference_text": "把刚才说的风量再减一档",
+      "asr_text": "把剛才說的風量再檢一檔",
+      "meta_info": "用例编号：TC-MUL-009 ｜ 模块：多轮对话 ｜ 场景：多轮参数回指 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-009",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-010.wav",
+      "case_id": "TC-MUL-010",
+      "condition": "clean",
+      "reference_text": "回到刚才那个导航",
+      "asr_text": "回到刚才那个岛航",
+      "meta_info": "用例编号：TC-MUL-010 ｜ 模块：多轮对话 ｜ 场景：跨话题回退 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-010",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-011.wav",
+      "case_id": "TC-MUL-011",
+      "condition": "clean",
+      "reference_text": "对就是那儿",
+      "asr_text": "對,就是那兒",
+      "meta_info": "用例编号：TC-MUL-011 ｜ 模块：多轮对话 ｜ 场景：确认类简短应答 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-011",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-MUL-012.wav",
+      "case_id": "TC-MUL-012",
+      "condition": "clean",
+      "reference_text": "副驾的关掉只留主驾的",
+      "asr_text": "副駕的官调,只留主駕的",
+      "meta_info": "用例编号：TC-MUL-012 ｜ 模块：多轮对话 ｜ 场景：多对象部分取消 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-MUL-012",
+      "condition": "clean",
+      "module": "多轮对话"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-001_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-001",
+      "condition": "SNR_10dB",
+      "reference_text": "把副驾的车窗关上",
+      "asr_text": "把副驾的车窗关上",
+      "meta_info": "用例编号：TC-NOI-001 ｜ 模块：噪声环境测试 ｜ 场景：风噪环境-车窗指令 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-001",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-002_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-002",
+      "condition": "SNR_10dB",
+      "reference_text": "把空调风量调到四档",
+      "asr_text": "把空调风量调到四张",
+      "meta_info": "用例编号：TC-NOI-002 ｜ 模块：噪声环境测试 ｜ 场景：路噪环境-空调风量 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-002",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-003_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-003",
+      "condition": "SNR_10dB",
+      "reference_text": "导航去最近的高速服务区",
+      "asr_text": "到航去最近的高速服務區",
+      "meta_info": "用例编号：TC-NOI-003 ｜ 模块：噪声环境测试 ｜ 场景：胎噪环境-导航服务区 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-003",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-004_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-004",
+      "condition": "SNR_10dB",
+      "reference_text": "打开前挡风玻璃除雾",
+      "asr_text": "打开钱打分锅离储物",
+      "meta_info": "用例编号：TC-NOI-004 ｜ 模块：噪声环境测试 ｜ 场景：强风噪-除雾安全指令 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-004",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-005_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-005",
+      "condition": "SNR_10dB",
+      "reference_text": "把后排屏幕关掉",
+      "asr_text": "把後台屏幕關掉",
+      "meta_info": "用例编号：TC-NOI-005 ｜ 模块：噪声环境测试 ｜ 场景：背景交谈干扰模拟-关屏 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-005",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-006_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-006",
+      "condition": "SNR_10dB",
+      "reference_text": "关窗",
+      "asr_text": "觀光",
+      "meta_info": "用例编号：TC-NOI-006 ｜ 模块：噪声环境测试 ｜ 场景：短指令抗噪-关窗 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-006",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-007_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-007",
+      "condition": "SNR_10dB",
+      "reference_text": "温度调到23.5度",
+      "asr_text": "昏暑较到23度半",
+      "meta_info": "用例编号：TC-NOI-007 ｜ 模块：噪声环境测试 ｜ 场景：噪声下数字半值 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-007",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-008_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-008",
+      "condition": "SNR_10dB",
+      "reference_text": "打开雨刮同时把车窗关上",
+      "asr_text": "打开雨刮,同时把车窗关上",
+      "meta_info": "用例编号：TC-NOI-008 ｜ 模块：噪声环境测试 ｜ 场景：噪声下双动作长句 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-008",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-009_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-009",
+      "condition": "SNR_10dB",
+      "reference_text": "打开ACC自适应巡航",
+      "asr_text": "打开ACC一字适应群号",
+      "meta_info": "用例编号：TC-NOI-009 ｜ 模块：噪声环境测试 ｜ 场景：噪声下英文缩写ACC ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-009",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-010_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-010",
+      "condition": "SNR_10dB",
+      "reference_text": "把音响关掉我要睡觉",
+      "asr_text": "把影像關掉我要睡覺",
+      "meta_info": "用例编号：TC-NOI-010 ｜ 模块：噪声环境测试 ｜ 场景：轻声模糊长指令 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-010",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-011_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-011",
+      "condition": "SNR_10dB",
+      "reference_text": "不要打开车窗把天窗开一点",
+      "asr_text": "不要打开车窗把天窗开一点",
+      "meta_info": "用例编号：TC-NOI-011 ｜ 模块：噪声环境测试 ｜ 场景：噪声下否定词-安全关键 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-011",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  },
+  {
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/noise/TC-NOI-012_tts_SNR_10dB.wav",
+      "case_id": "TC-NOI-012",
+      "condition": "SNR_10dB",
+      "reference_text": "拨打10086查询话费",
+      "asr_text": "拨打1086查询贩费",
+      "meta_info": "用例编号：TC-NOI-012 ｜ 模块：噪声环境测试 ｜ 场景：噪声下电话长数字 ｜ 条件：SNR_10dB ｜ 来源：合成示例语音(synthetic_tts)+合成噪声(SNR=10dB)"
+    },
+    "meta": {
+      "case_id": "TC-NOI-012",
+      "condition": "SNR_10dB",
+      "module": "噪声环境测试"
+    }
+  }
+]

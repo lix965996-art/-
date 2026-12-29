@@ -1,0 +1,33 @@
+<View>
+  <Header value="智能座舱语音交互评测标注平台" />
+  <View style="background: #f5f7fa; padding: 10px; border-radius: 6px; margin-bottom: 8px;">
+    <Text name="meta_info" value="$meta_info" />
+  </View>
+
+  <Header value="1. 测试音频（点击播放，可反复听）" />
+  <Audio name="audio" value="$audio" />
+
+  <View style="background: #fffbe6; border: 1px solid #ffe58f; padding: 10px; border-radius: 6px; margin: 10px 0;">
+    <Header value="标准参考文本（Ground Truth）" size="5" />
+    <Text name="reference_display" value="$reference_text" />
+  </View>
+
+  <View style="background: #e6f7ff; border: 1px solid #91d5ff; padding: 10px; border-radius: 6px; margin: 10px 0;">
+    <Header value="Whisper 原始识别文本（可在此修改）" size="5" />
+  </View>
+  <TextArea name="corrected_text" toName="audio" value="$asr_text" rows="3" placeholder="请核对上方 Whisper 识别结果，直接在此修改为正确文本..." required="true" />
+
+  <Header value="2. 识别错误类型（可多选；完全正确请选“正确识别”）" />
+  <Choices name="error_types" toName="audio" choice="multiple" showInline="false" required="true">
+    <Choice value="正确识别" />
+    <Choice value="语音漏识别" />
+    <Choice value="同音词错误" />
+    <Choice value="数字识别错误" />
+    <Choice value="意图理解错误" />
+    <Choice value="噪声干扰" />
+    <Choice value="其他错误" />
+  </Choices>
+
+  <Header value="3. 问题描述与备注（选填，用于测试报告问题追踪）" />
+  <TextArea name="problem_note" toName="audio" rows="2" placeholder="例如：'车窗'被识别成'车窗'以外的词、'26'被识别为'2.6'、句尾漏识别'关闭'等" />
+</View>

@@ -1,0 +1,121 @@
+﻿case_id,clean_wav,utterance,voice,tts_rate,speech_source,note
+TC-AC-001,data/audio/clean/TC-AC-001.wav,打开空调，将温度设置为26度。,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-002,data/audio/clean/TC-AC-002.wav,把主驾空调调到二十四度,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-003,data/audio/clean/TC-AC-003.wav,空调温度再调高两度,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-004,data/audio/clean/TC-AC-004.wav,有点冷，把空调调低一点,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-005,data/audio/clean/TC-AC-005.wav,把风量调到三档,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-006,data/audio/clean/TC-AC-006.wav,风太大了，小一点风,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-007,data/audio/clean/TC-AC-007.wav,空调改成吹脚和吹玻璃模式,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-008,data/audio/clean/TC-AC-008.wav,外面尾气太重了，切成内循环,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-009,data/audio/clean/TC-AC-009.wav,前挡风玻璃起雾了，开除雾,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-010,data/audio/clean/TC-AC-010.wav,副驾太热了，把副驾温度降到22度,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-011,data/audio/clean/TC-AC-011.wav,把后排空调关掉，前排保持,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AC-012,data/audio/clean/TC-AC-012.wav,把空调温度调到最低,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-001,data/audio/clean/TC-AMB-001.wav,太热了,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-002,data/audio/clean/TC-AMB-002.wav,车里有点闷,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-003,data/audio/clean/TC-AMB-003.wav,调高一点,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-004,data/audio/clean/TC-AMB-004.wav,车里味儿大,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-005,data/audio/clean/TC-AMB-005.wav,嗯……那个，帮我导一下航到万达广场,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-006,data/audio/clean/TC-AMB-006.wav,把温度调到二十五……不对，调到二十三度,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-007,data/audio/clean/TC-AMB-007.wav,去佛山站，算了不去那，去广州东站,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-008,data/audio/clean/TC-AMB-008.wav,窗户，嗯，左边那个,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-009,data/audio/clean/TC-AMB-009.wav,把车窗降二,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-010,data/audio/clean/TC-AMB-010.wav,难道不能把空调关小一点吗？,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-011,data/audio/clean/TC-AMB-011.wav,把窗子打开哈，有点热得很,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-AMB-012,data/audio/clean/TC-AMB-012.wav,声音小点,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-001,data/audio/clean/TC-DOR-001.wav,解锁全车车门,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-002,data/audio/clean/TC-DOR-002.wav,打开后排左右两侧的儿童安全锁,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-003,data/audio/clean/TC-DOR-003.wav,把后备箱尾门打开,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-004,data/audio/clean/TC-DOR-004.wav,后备箱关一下，我手里有东西,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-005,data/audio/clean/TC-DOR-005.wav,电动尾门高度调到百分之六十,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-006,data/audio/clean/TC-DOR-006.wav,打开充电口盖，我要充电,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-007,data/audio/clean/TC-DOR-007.wav,右后车门没关严，帮我重新锁一下,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-008,data/audio/clean/TC-DOR-008.wav,现在车速60公里，把车门解锁,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-009,data/audio/clean/TC-DOR-009.wav,打开右侧电动滑门,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-010,data/audio/clean/TC-DOR-010.wav,用手机蓝牙钥匙把车门锁上,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-011,data/audio/clean/TC-DOR-011.wav,只开左后车门，其他车门保持锁止,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-DOR-012,data/audio/clean/TC-DOR-012.wav,开一下后面的盖子，我要放行李,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-001,data/audio/clean/TC-MUL-001.wav,再调低两度,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-002,data/audio/clean/TC-MUL-002.wav,改成走高速的路线,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-003,data/audio/clean/TC-MUL-003.wav,换成他的其他专辑,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-004,data/audio/clean/TC-MUL-004.wav,右边那个再开大点,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-005,data/audio/clean/TC-MUL-005.wav,打那个北京的号码,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-006,data/audio/clean/TC-MUL-006.wav,风也别太大,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-007,data/audio/clean/TC-MUL-007.wav,胎压低的话怎么办,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-008,data/audio/clean/TC-MUL-008.wav,算了，先找个厕所,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-009,data/audio/clean/TC-MUL-009.wav,把刚才说的风量再减一档,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-010,data/audio/clean/TC-MUL-010.wav,回到刚才那个导航,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-011,data/audio/clean/TC-MUL-011.wav,对，就是那儿,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUL-012,data/audio/clean/TC-MUL-012.wav,副驾的关掉，只留主驾的,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-001,data/audio/clean/TC-MUS-001.wav,播放周杰伦的晴天,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-002,data/audio/clean/TC-MUS-002.wav,播放林俊杰的专辑江南,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-003,data/audio/clean/TC-MUS-003.wav,放点轻音乐，我想休息一下,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-004,data/audio/clean/TC-MUS-004.wav,音乐先暂停一下,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-005,data/audio/clean/TC-MUS-005.wav,继续刚才那首歌,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-006,data/audio/clean/TC-MUS-006.wav,切下一首歌,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-007,data/audio/clean/TC-MUS-007.wav,音量调到十五,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-008,data/audio/clean/TC-MUS-008.wav,声音太大了，调小两格,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-009,data/audio/clean/TC-MUS-009.wav,这首歌不错，帮我收藏起来,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-010,data/audio/clean/TC-MUS-010.wav,从一分三十秒开始播,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-011,data/audio/clean/TC-MUS-011.wav,切换成蓝牙音乐播放,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-MUS-012,data/audio/clean/TC-MUS-012.wav,播放一首 Taylor Swift 的 Love Story,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-001,data/audio/clean/TC-NAV-001.wav,导航去广州南站,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-002,data/audio/clean/TC-NAV-002.wav,先导航到佛山创意产业园，再去岭南天地,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-003,data/audio/clean/TC-NAV-003.wav,附近有没有空闲的快充站,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-004,data/audio/clean/TC-NAV-004.wav,避开高速，走国道去肇庆,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-005,data/audio/clean/TC-NAV-005.wav,沿途找一个麦当劳，顺便加个油,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-006,data/audio/clean/TC-NAV-006.wav,导航回家,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-007,data/audio/clean/TC-NAV-007.wav,退出当前导航，重新规划路线,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-008,data/audio/clean/TC-NAV-008.wav,去禅城区季华五路28号,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-009,data/audio/clean/TC-NAV-009.wav,导航到河北蔚县,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-010,data/audio/clean/TC-NAV-010.wav,导航去重庆涪陵,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-011,data/audio/clean/TC-NAV-011.wav,导航去白云机场T2航站楼,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NAV-012,data/audio/clean/TC-NAV-012.wav,前面五公里路况怎么样，堵不堵？,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-001,data/audio/clean/TC-NOI-001.wav,把副驾的车窗关上,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-002,data/audio/clean/TC-NOI-002.wav,把空调风量调到四档,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-003,data/audio/clean/TC-NOI-003.wav,导航去最近的高速服务区,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-004,data/audio/clean/TC-NOI-004.wav,打开前挡风玻璃除雾,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-005,data/audio/clean/TC-NOI-005.wav,把后排屏幕关掉,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-006,data/audio/clean/TC-NOI-006.wav,关窗,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-007,data/audio/clean/TC-NOI-007.wav,温度调到二十三度半,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-008,data/audio/clean/TC-NOI-008.wav,打开雨刮，同时把车窗关上,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-009,data/audio/clean/TC-NOI-009.wav,打开ACC自适应巡航,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-010,data/audio/clean/TC-NOI-010.wav,把音响关掉，我要睡觉,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-011,data/audio/clean/TC-NOI-011.wav,不要打开车窗，把天窗开一点,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-NOI-012,data/audio/clean/TC-NOI-012.wav,拨打10086查询话费,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-001,data/audio/clean/TC-STS-001.wav,现在还能跑多少公里？,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-002,data/audio/clean/TC-STS-002.wav,电池还剩百分之多少电？,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-003,data/audio/clean/TC-STS-003.wav,左后轮胎压正常吗？,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-004,data/audio/clean/TC-STS-004.wav,我现在开多快？,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-005,data/audio/clean/TC-STS-005.wav,最近一百公里的平均油耗是多少？,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-006,data/audio/clean/TC-STS-006.wav,距离下次保养还有多远？,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-007,data/audio/clean/TC-STS-007.wav,四个车门都关好了吗？,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-008,data/audio/clean/TC-STS-008.wav,仪表盘上黄色的发动机灯亮了是什么意思？,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-009,data/audio/clean/TC-STS-009.wav,现在充电功率是多少千瓦？,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-010,data/audio/clean/TC-STS-010.wav,车内现在多少度？,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-011,data/audio/clean/TC-STS-011.wav,胎压是二点三还是二点五？,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-STS-012,data/audio/clean/TC-STS-012.wav,帮我看看还剩多少油、续航多少公里，还能不能撑到服务区,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-001,data/audio/clean/TC-TEL-001.wav,打电话给张三,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-002,data/audio/clean/TC-TEL-002.wav,拨打10086,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-003,data/audio/clean/TC-TEL-003.wav,拨打13800138000,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-004,data/audio/clean/TC-TEL-004.wav,拨打幺三八九五二零一二三四,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-005,data/audio/clean/TC-TEL-005.wav,重拨刚才那个未接电话,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-006,data/audio/clean/TC-TEL-006.wav,接听电话，打开免提,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-007,data/audio/clean/TC-TEL-007.wav,挂断这个陌生来电,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-008,data/audio/clean/TC-TEL-008.wav,通话保持静音，先别让对方听到,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-009,data/audio/clean/TC-TEL-009.wav,打给李经理的手机号，别打座机,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-010,data/audio/clean/TC-TEL-010.wav,打给刘洋,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-011,data/audio/clean/TC-TEL-011.wav,拨打120急救电话,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-TEL-012,data/audio/clean/TC-TEL-012.wav,帮我回一下下午三点给我打过电话的王总，用蓝牙电话拨过去,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-001,data/audio/clean/TC-WIN-001.wav,把主驾驶车窗全部打开,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-002,data/audio/clean/TC-WIN-002.wav,右后车窗打开三分之一,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-003,data/audio/clean/TC-WIN-003.wav,主驾车窗开条缝透透气,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-004,data/audio/clean/TC-WIN-004.wav,把车窗摇下来一半,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-005,data/audio/clean/TC-WIN-005.wav,把车窗升起来,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-006,data/audio/clean/TC-WIN-006.wav,车窗开四指宽,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-007,data/audio/clean/TC-WIN-007.wav,打开前排两个车窗，关闭后排车窗,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-008,data/audio/clean/TC-WIN-008.wav,把天窗遮阳帘打开一半,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-009,data/audio/clean/TC-WIN-009.wav,把后排儿童车窗锁打开,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-010,data/audio/clean/TC-WIN-010.wav,左后车窗下降百分之四十,Microsoft Huihui Desktop,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-011,data/audio/clean/TC-WIN-011.wav,帮我把右边两个车窗都降下来一半，左边的先不要动,Microsoft Kangkang,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）
+TC-WIN-012,data/audio/clean/TC-WIN-012.wav,关窗,Microsoft Yaoyao,0,synthetic_tts,Windows SAPI 合成语音示例数据（非真人录音）

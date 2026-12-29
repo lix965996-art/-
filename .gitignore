@@ -1,0 +1,38 @@
+# Python environments & caches
+.venv/
+.venv-labelstudio/
+.venv_conda_backup*/
+.python-runtime/
+.uv-cache/
+.downloads/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Large model weights & local binaries
+models/whisper/*.pt
+tools/uv.exe
+
+# Label Studio local runtime state, credentials & logs
+label_studio/data/
+label_studio/local_credentials.json
+label_studio/*.log
+*.log
+
+# Personal voice / ambient recordings & temporary office lock files
+data/audio/recordings/*
+!data/audio/recordings/.gitkeep
+data/audio/noise/real_ambient/
+data/ground_truth/real_ambient_observation.json
+data/audio/uploads/
+~$*.xlsx
+results/backups/
+results/runs/
+results/errors.log
+results/last_recorded_test.json
+label_studio/label_studio_verification.json
+日常使用说明.md
+
+# OS noise
+.DS_Store
+Thumbs.db

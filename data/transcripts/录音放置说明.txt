@@ -1,0 +1,13 @@
+如何放你自己的录音来批量测试？
+=====================================
+
+方式 1（最简单）：直接把 WAV 或 MP3 命名为“测试用例编号.wav”（如 TC-AC-001.wav），
+放进 data/audio/recordings/ 目录即可。
+平台批量测试时会自动找到它，并优先于合成示例语音执行，来源标记为 real_recording。
+
+方式 2（任意文件名/路径）：编辑本目录下的 custom_recordings.csv，格式如下（UTF-8 编码）：
+case_id,audio_path,reference_text
+TC-AC-001,data/audio/recordings/我的录音1.wav,打开空调将温度设置为26度
+说明：reference_text 列可留空，留空时使用测试用例表中的“标准参考文本”。
+
+方式 3（交互录音）：双击 start.bat 进入菜单选【2】，输入用例编号，跟着提示对着麦克风朗读即可。

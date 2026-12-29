@@ -1,0 +1,524 @@
+[
+  {
+    "id": 2,
+    "annotations": [
+      {
+        "id": 1,
+        "completed_by": 1,
+        "result": [
+          {
+            "from_name": "corrected_text",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "把主驾空调调到24度"
+              ]
+            }
+          },
+          {
+            "from_name": "error_types",
+            "to_name": "audio",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "数字识别错误"
+              ]
+            }
+          },
+          {
+            "from_name": "problem_note",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "【自动化接口验收测试提交】通过 API 自动提交以验证标注/导出接口可用性，非人工听音结论。"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-29T10:02:14.835511Z",
+        "updated_at": "2026-12-29T10:02:14.835511Z",
+        "draft_created_at": null,
+        "lead_time": 8.5,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "9461344f-a03d-4671-b91f-998ac1239f53",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 2,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-002.wav",
+      "case_id": "TC-AC-002",
+      "condition": "clean",
+      "reference_text": "把主驾空调调到24度",
+      "asr_text": "把主架空调调到24度",
+      "meta_info": "用例编号：TC-AC-002 ｜ 模块：空调控制 ｜ 场景：温度设定-中文数字读法 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-002",
+      "condition": "clean",
+      "module": "空调控制"
+    },
+    "created_at": "2026-12-29T10:02:09.608021Z",
+    "updated_at": "2026-12-29T10:04:46.792944Z",
+    "allow_skip": true,
+    "inner_id": 2,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 3,
+    "annotations": [
+      {
+        "id": 2,
+        "completed_by": 1,
+        "result": [
+          {
+            "from_name": "corrected_text",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "空调温度再调高两度"
+              ]
+            }
+          },
+          {
+            "from_name": "error_types",
+            "to_name": "audio",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "数字识别错误"
+              ]
+            }
+          },
+          {
+            "from_name": "problem_note",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "【自动化接口验收测试提交】通过 API 自动提交以验证标注/导出接口可用性，非人工听音结论。"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-29T10:02:15.042563Z",
+        "updated_at": "2026-12-29T10:02:15.042563Z",
+        "draft_created_at": null,
+        "lead_time": 8.5,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "7ffe6546-4299-428a-928b-2e9e4fb9c2fe",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 3,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-003.wav",
+      "case_id": "TC-AC-003",
+      "condition": "clean",
+      "reference_text": "空调温度再调高两度",
+      "asr_text": "空调温度再调高2度",
+      "meta_info": "用例编号：TC-AC-003 ｜ 模块：空调控制 ｜ 场景：相对调节-温度升高 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-003",
+      "condition": "clean",
+      "module": "空调控制"
+    },
+    "created_at": "2026-12-29T10:02:09.608591Z",
+    "updated_at": "2026-12-29T10:04:46.986453Z",
+    "allow_skip": true,
+    "inner_id": 3,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 5,
+    "annotations": [
+      {
+        "id": 3,
+        "completed_by": 1,
+        "result": [
+          {
+            "from_name": "corrected_text",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "把风量调到三档"
+              ]
+            }
+          },
+          {
+            "from_name": "error_types",
+            "to_name": "audio",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "其他错误"
+              ]
+            }
+          },
+          {
+            "from_name": "problem_note",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "【自动化接口验收测试提交】通过 API 自动提交以验证标注/导出接口可用性，非人工听音结论。"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-29T10:02:15.267623Z",
+        "updated_at": "2026-12-29T10:02:15.267623Z",
+        "draft_created_at": null,
+        "lead_time": 8.5,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "1fe9d687-3918-4480-bbc1-e6204d6f644e",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 5,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-005.wav",
+      "case_id": "TC-AC-005",
+      "condition": "clean",
+      "reference_text": "把风量调到三档",
+      "asr_text": "把風量調到三檔",
+      "meta_info": "用例编号：TC-AC-005 ｜ 模块：空调控制 ｜ 场景：风量档位-具体数字 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-005",
+      "condition": "clean",
+      "module": "空调控制"
+    },
+    "created_at": "2026-12-29T10:02:09.608591Z",
+    "updated_at": "2026-12-29T10:04:47.370124Z",
+    "allow_skip": true,
+    "inner_id": 5,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 6,
+    "annotations": [
+      {
+        "id": 4,
+        "completed_by": 1,
+        "result": [
+          {
+            "from_name": "corrected_text",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "风太大了小一点风"
+              ]
+            }
+          },
+          {
+            "from_name": "error_types",
+            "to_name": "audio",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "其他错误"
+              ]
+            }
+          },
+          {
+            "from_name": "problem_note",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "【自动化接口验收测试提交】通过 API 自动提交以验证标注/导出接口可用性，非人工听音结论。"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-29T10:02:15.472338Z",
+        "updated_at": "2026-12-29T10:02:15.472338Z",
+        "draft_created_at": null,
+        "lead_time": 8.5,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "10cf3925-d2e2-4646-96dd-8eeef864fbb4",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 6,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-006.wav",
+      "case_id": "TC-AC-006",
+      "condition": "clean",
+      "reference_text": "风太大了小一点风",
+      "asr_text": "風太大了,小一點風",
+      "meta_info": "用例编号：TC-AC-006 ｜ 模块：空调控制 ｜ 场景：风量调节-模糊档位 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-006",
+      "condition": "clean",
+      "module": "空调控制"
+    },
+    "created_at": "2026-12-29T10:02:09.608591Z",
+    "updated_at": "2026-12-29T10:04:47.567447Z",
+    "allow_skip": true,
+    "inner_id": 6,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 10,
+    "annotations": [
+      {
+        "id": 5,
+        "completed_by": 1,
+        "result": [
+          {
+            "from_name": "corrected_text",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "副驾太热了把副驾温度降到22度"
+              ]
+            }
+          },
+          {
+            "from_name": "error_types",
+            "to_name": "audio",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "数字识别错误"
+              ]
+            }
+          },
+          {
+            "from_name": "problem_note",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "【自动化接口验收测试提交】通过 API 自动提交以验证标注/导出接口可用性，非人工听音结论。"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-29T10:02:15.691190Z",
+        "updated_at": "2026-12-29T10:02:15.691190Z",
+        "draft_created_at": null,
+        "lead_time": 8.5,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "c0eb9053-12ac-4363-ad44-500eab43f7f9",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 10,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-010.wav",
+      "case_id": "TC-AC-010",
+      "condition": "clean",
+      "reference_text": "副驾太热了把副驾温度降到22度",
+      "asr_text": "副架太热了,把副架温度降到22度",
+      "meta_info": "用例编号：TC-AC-010 ｜ 模块：空调控制 ｜ 场景：分区控制-副驾专属 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-010",
+      "condition": "clean",
+      "module": "空调控制"
+    },
+    "created_at": "2026-12-29T10:02:09.608591Z",
+    "updated_at": "2026-12-29T10:04:48.345715Z",
+    "allow_skip": true,
+    "inner_id": 10,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  },
+  {
+    "id": 11,
+    "annotations": [
+      {
+        "id": 6,
+        "completed_by": 1,
+        "result": [
+          {
+            "from_name": "corrected_text",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "把后排空调关掉前排保持"
+              ]
+            }
+          },
+          {
+            "from_name": "error_types",
+            "to_name": "audio",
+            "type": "choices",
+            "value": {
+              "choices": [
+                "其他错误"
+              ]
+            }
+          },
+          {
+            "from_name": "problem_note",
+            "to_name": "audio",
+            "type": "textarea",
+            "value": {
+              "text": [
+                "【自动化接口验收测试提交】通过 API 自动提交以验证标注/导出接口可用性，非人工听音结论。"
+              ]
+            }
+          }
+        ],
+        "was_cancelled": false,
+        "ground_truth": false,
+        "created_at": "2026-12-29T10:02:15.913819Z",
+        "updated_at": "2026-12-29T10:02:15.913819Z",
+        "draft_created_at": null,
+        "lead_time": 8.5,
+        "prediction": {},
+        "result_count": 1,
+        "unique_id": "4df12ea1-a0f7-49b7-8e45-2ff87f50b011",
+        "import_id": null,
+        "last_action": null,
+        "bulk_created": false,
+        "task": 11,
+        "project": 1,
+        "updated_by": 1,
+        "parent_prediction": null,
+        "parent_annotation": null,
+        "last_created_by": null
+      }
+    ],
+    "drafts": [],
+    "predictions": [],
+    "data": {
+      "audio": "/data/local-files/?d=data/audio/clean/TC-AC-011.wav",
+      "case_id": "TC-AC-011",
+      "condition": "clean",
+      "reference_text": "把后排空调关掉前排保持",
+      "asr_text": "把後排空調關掉,前排保持",
+      "meta_info": "用例编号：TC-AC-011 ｜ 模块：空调控制 ｜ 场景：多区域组合开关 ｜ 条件：clean ｜ 来源：合成示例语音(synthetic_tts)"
+    },
+    "meta": {
+      "case_id": "TC-AC-011",
+      "condition": "clean",
+      "module": "空调控制"
+    },
+    "created_at": "2026-12-29T10:02:09.608591Z",
+    "updated_at": "2026-12-29T10:04:48.544080Z",
+    "allow_skip": true,
+    "inner_id": 11,
+    "total_annotations": 1,
+    "cancelled_annotations": 0,
+    "total_predictions": 0,
+    "comment_count": 0,
+    "unresolved_comment_count": 0,
+    "last_comment_updated_at": null,
+    "project": 1,
+    "updated_by": 1,
+    "comment_authors": []
+  }
+]

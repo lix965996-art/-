@@ -1,0 +1,54 @@
+{
+  "project_name": "智能座舱语音交互测试与数据分析平台",
+  "project_name_en": "Intelligent Cockpit Voice Testing & Analysis Platform",
+  "model": {
+    "name": "small",
+    "device": "auto",
+    "language": "zh",
+    "download_root": "models/whisper",
+    "temperature": 0.0,
+    "beam_size": 5,
+    "condition_on_previous_text": false,
+    "fp16_auto": true,
+    "initial_prompt": null
+  },
+  "paths": {
+    "test_cases_csv": "data/test_cases/test_cases.csv",
+    "test_cases_xlsx": "data/test_cases/test_cases.xlsx",
+    "clean_audio_dir": "data/audio/clean",
+    "noise_audio_dir": "data/audio/noise",
+    "recordings_dir": "data/audio/recordings",
+    "transcripts_dir": "data/transcripts",
+    "results_dir": "results",
+    "reports_dir": "reports",
+    "figures_dir": "reports/figures"
+  },
+  "metrics": {
+    "pass_cer_threshold": 0.0,
+    "explain": "通过判定口径：严格归一化后的 CER <= pass_cer_threshold（默认 0.0，即标点与空白归一后字面完全一致）。同时额外统计数字归一后的 CER 作为参考口径。",
+    "top_error_scenarios_count": 5,
+    "typical_error_cases_count": 10
+  },
+  "noise": {
+    "snr_levels_db": [20, 10, 5, 0],
+    "target_snr_for_noise_module_db": 10,
+    "noise_type": "pink_noise_synthetic",
+    "explain": "噪声为程序合成的粉红噪声（模拟低频路噪/风噪频谱特征），非实车采集噪声；所有加噪数据均明确标记来源。"
+  },
+  "demo": {
+    "tts_voice_names": [
+      "Microsoft Huihui Desktop",
+      "Microsoft Kangkang",
+      "Microsoft Yaoyao"
+    ],
+    "tts_rate": 0
+  },
+  "label_studio": {
+    "port": 8080,
+    "host": "localhost",
+    "url": "http://localhost:8080",
+    "data_dir": "label_studio/data",
+    "export_dir": "label_studio/exports",
+    "config_xml": "config/label_studio_config.xml"
+  }
+}
