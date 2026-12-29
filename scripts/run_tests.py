@@ -388,7 +388,7 @@ def run_test_suite(
         "executed_case_count_this_run": executed_case_count,
         "skipped_case_count_this_run": skipped_count,
         "inference_calls_this_run": len(detail_rows),
-        "run_details_csv": str(run_details_path),
+        "run_details_csv": (Path(cfg["paths"]["results_dir"]) / run_details_path.name).as_posix(),
     }
     meta_path = results_dir / "execution_meta.json"
     # 若是分多次追加测试（例如先合成示例、再录几条真人录音），保留全部 metadata 列表历史
