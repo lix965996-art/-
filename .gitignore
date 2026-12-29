@@ -33,6 +33,10 @@ results/last_recorded_test.json
 label_studio/label_studio_verification.json
 日常使用说明.md
 
+.env
+.env.*
+!.env.example
+
 # OS noise
 .DS_Store
 Thumbs.db
