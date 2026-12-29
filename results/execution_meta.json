@@ -16,7 +16,7 @@
     "executed_case_count_this_run": 12,
     "skipped_case_count_this_run": 0,
     "inference_calls_this_run": 12,
-    "run_details_csv": "D:\\Projects\\IntelligentCockpitTest\\results\\run_details.csv"
+    "run_details_csv": "results/run_details.csv"
   },
   "history": [
     {
@@ -35,7 +35,7 @@
       "executed_case_count_this_run": 120,
       "skipped_case_count_this_run": 0,
       "inference_calls_this_run": 168,
-      "run_details_csv": "D:\\Projects\\IntelligentCockpitTest\\results\\run_details.csv"
+      "run_details_csv": "results/run_details.csv"
     },
     {
       "last_run_time": "2026-12-29 18:11:10",
@@ -53,7 +53,7 @@
       "executed_case_count_this_run": 3,
       "skipped_case_count_this_run": 0,
       "inference_calls_this_run": 3,
-      "run_details_csv": "D:\\Projects\\IntelligentCockpitTest\\results\\run_details.csv"
+      "run_details_csv": "results/run_details.csv"
     },
     {
       "last_run_time": "2026-12-29 18:12:44",
@@ -71,7 +71,7 @@
       "executed_case_count_this_run": 3,
       "skipped_case_count_this_run": 0,
       "inference_calls_this_run": 3,
-      "run_details_csv": "D:\\Projects\\IntelligentCockpitTest\\results\\run_details.csv"
+      "run_details_csv": "results/run_details.csv"
     },
     {
       "last_run_time": "2026-12-29 18:35:36",
@@ -90,7 +90,7 @@
       "executed_case_count_this_run": 12,
       "skipped_case_count_this_run": 0,
       "inference_calls_this_run": 12,
-      "run_details_csv": "D:\\Projects\\IntelligentCockpitTest\\results\\run_details.csv"
+      "run_details_csv": "results/run_details.csv"
     },
     {
       "last_run_time": "2026-12-29 18:37:17",
@@ -109,7 +109,7 @@
       "executed_case_count_this_run": 12,
       "skipped_case_count_this_run": 0,
       "inference_calls_this_run": 12,
-      "run_details_csv": "D:\\Projects\\IntelligentCockpitTest\\results\\run_details.csv"
+      "run_details_csv": "results/run_details.csv"
     },
     {
       "last_run_time": "2026-12-29 18:38:11",
@@ -128,7 +128,7 @@
       "executed_case_count_this_run": 12,
       "skipped_case_count_this_run": 0,
       "inference_calls_this_run": 12,
-      "run_details_csv": "D:\\Projects\\IntelligentCockpitTest\\results\\run_details.csv"
+      "run_details_csv": "results/run_details.csv"
     }
   ]
 }
